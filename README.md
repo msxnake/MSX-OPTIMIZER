@@ -56,3 +56,5 @@ Cada snippet se contrasta, cuando existe, con:
 - Foro de desarrollo de MSX Resource Center: https://www.msx.org/forum/msx-talk/development
 - MSX Assembly Page de Grauw: https://map.grauw.nl/ (VDP, I/O, BIOS, rutinas rápidas)
 - Wiki de msx.org (BIOS, variables de sistema, hooks): https://www.msx.org/wiki/
+- Servidores de Discord de la comunidad MSX (desarrollo y ensamblador).
+  Se citan por nombre de servidor y canal, ya que sus mensajes no tienen enlace público.
