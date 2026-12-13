@@ -1,0 +1,17 @@
+# Nunca subir ROMs ni volcados completos
+*.rom
+*.ROM
+*.mx1
+*.mx2
+*.dsk
+*.DSK
+*.cas
+*.CAS
+*.bin
+*.BIN
+*.zip
+*.7z
+# Desensamblados completos generados (solo se suben snippets)
+*.full.asm
+dis/
+work/
