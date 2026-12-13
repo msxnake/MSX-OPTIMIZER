@@ -24,6 +24,8 @@ snippets/
   memoria/        Mappers, slots, copias de bloques
   matematicas/    Multiplicación, división, aleatorios, tablas
   descompresion/  RLE, LZ y otros formatos de datos
+  bios/           Sustitutos rápidos de la BIOS y uso de la página 0
+                  (0000h-3FFFh) con RAM o con la propia ROM
   general/        Lo que no encaja en las anteriores
 juegos/
   <juego>.md      Ficha del juego estudiado con enlaces a sus snippets
@@ -37,3 +39,12 @@ Nombre de archivo de un snippet: `snippets/<categoria>/<nombre-en-kebab>.md`.
 ## Sistemas
 
 Cada snippet indica en qué máquinas funciona: `MSX1`, `MSX2`, `MSX2+`, `turbo R`.
+
+## Sin BIOS
+
+Muchos juegos evitan la BIOS (llamadas lentas, cambios de slot, `EI` implícitos)
+y escriben sus propias rutinas. Algunos además conmutan la página 0
+(0000h-3FFFh) a RAM o a la propia ROM para tener ahí su vector de interrupción
+`RST 38h` y sus rutinas. Los snippets de `snippets/bios/` documentan qué rutina
+de la BIOS sustituyen, cuánto ganan y qué hay que preparar (slots, `H.TIMI`,
+vuelta a la BIOS si hace falta).
