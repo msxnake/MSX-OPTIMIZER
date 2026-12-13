@@ -43,3 +43,7 @@ temporización del VDP, slots, límites de tamaño...).
 
 ## Alternativas
 Otras formas de hacer lo mismo y cuándo convienen.
+
+## Referencias
+Hilos del foro de desarrollo de msx.org, artículos de map.grauw.nl u otras
+fuentes que tratan la misma técnica (enlace y una línea de qué aporta).
