@@ -29,6 +29,9 @@ snippets/
   general/        Lo que no encaja en las anteriores
 juegos/
   <juego>.md      Ficha del juego estudiado con enlaces a sus snippets
+guias/
+  <tema>.md       Guías que comparan técnicas de varios juegos
+                  (p. ej. coste por sprite y por bala)
 plantillas/
   snippet.md      Plantilla para crear un snippet nuevo
   juego.md        Plantilla para la ficha de un juego
